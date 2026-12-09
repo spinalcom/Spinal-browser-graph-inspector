@@ -1,16 +1,12 @@
 {
   "compilerOptions": {
-    "module": "CommonJS",
     "noImplicitAny": true,
     "noImplicitThis": true,
     "noImplicitReturns": true,
     "sourceMap": true,
-    "downlevelIteration": true,
-    "baseUrl": "src",
-    "target": "es6",
+    "target": "ES2019",
     "experimentalDecorators": true,
     "skipLibCheck": true,
-    "moduleResolution": "node",
     "strict": false,
   },
   "extends": "@vue/tsconfig/tsconfig.json",

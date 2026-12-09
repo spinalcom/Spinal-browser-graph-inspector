@@ -33,7 +33,7 @@ import { aliases, fa } from "vuetify/lib/iconsets/fa";
 import { mdi } from "vuetify/lib/iconsets/mdi";
 import * as components from "vuetify/lib/components";
 import * as directives from "vuetify/lib/directives";
-import { VNumberInput } from "vuetify/lib/labs/VNumberInput";
+import { VNumberInput } from "vuetify/lib/components/VNumberInput";
 
 components.VNumberInput = VNumberInput;
 

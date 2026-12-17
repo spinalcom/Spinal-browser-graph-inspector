@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "description": "",
   "scripts": {
-    "build": "rm -rf www && parcel build src/index.html --no-autoinstall --no-optimize --public-url '/html/graph-inspector/' --dist-dir www/ --no-scope-hoist --no-content-hash",
+    "build": "rm -rf www && parcel build src/index.html --no-autoinstall --no-optimize --public-url '/html/graph-inspector/' --dist-dir www/ --no-scope-hoist",
     "dev": "parcel watch src/index.html  --public-url '/html/graph-inspector/' --dist-dir www/"
   },
   "keywords": [],

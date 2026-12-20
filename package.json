@@ -39,8 +39,5 @@
   "overrides": {
     "@parcel/core": "~2.13.3",
     "d3-color": "^3.1.0"
-  },
-  "engines": {
-    "node": ">=24"
   }
 }

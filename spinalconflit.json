@@ -1,0 +1,14 @@
+{
+  "spinal-core-connectorjs": {
+    "forceCommit": "a3ff78bd306f2786cacb10383009367ac5543bb8",
+    "found": {}
+  },
+  "spinal-model-analysis": {
+    "forceCommit": "stable-v3",
+    "found": {}
+  },
+  "spinal-model-bacnet": {
+    "forceCommit": "",
+    "found": {}
+  }
+}

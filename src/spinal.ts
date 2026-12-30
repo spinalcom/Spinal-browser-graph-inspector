@@ -23,7 +23,7 @@
  */
 
 import { FileSystem, spinalCore } from "spinal-core-connectorjs";
-import axios from "axios";
+import { askUserId } from "./askUserId";
 
 export class SpinalIO {
   static instance: SpinalIO | null = null;
@@ -61,12 +61,7 @@ export class SpinalIO {
 
     this.connectPromise = new Promise<FileSystem>(async (resolve, reject) => {
       try {
-        const response = await axios.get(`${serverHost}/get_user_id`, {
-          params: {
-            u: user.username,
-            p: user.password,
-          },
-        });
+        const response = await askUserId(serverHost, user.username, user.password);
         let id = parseInt(response.data);
         const host = serverHost.replace(/https?:\/\//, "");
         this.conn = spinalCore.connect(
